@@ -1,0 +1,10 @@
+{
+  "name": "vexel-telegram-bot",
+  "version": "2.0.0",
+  "description": "Vexel AI with Two-Way Admin Report Bridge by @danzyzid",
+  "main": "netlify/functions/webhook.js",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^0.1.1"
+  }
+}
